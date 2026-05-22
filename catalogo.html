@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' link rel="stylesheet">
+    <link rel="stylesheet" href="catalogo.css">
+    <title>Game store</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-content">
+            <h1><i class='bx bxs-game'></i> Game Store</h1>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Buscar jogo...">
+                    <i class="bx bxs-cart"></i>
+                </div>
+                <button class="cart-btn" id="cart-button">
+                    <i class="bx bxs-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="logout-btn" id="logout">
+                    <i class="bx bx-log-out"></i> Sair
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="store-container">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="acao">Ação</button>
+            <button class="filter-btn" data-filter="RPG">RPG</button>
+            <button class="filter-btn" data-filter="esporte">Esporte</button>
+            <button class="filter-btn" data-filter="promocao">Promoção</button>
+        </div>
+
+        <div class="cart-modal" id="cart-modal">
+            <div class="cart-content">
+                <div class="cart-header">
+                    <h2><i class='bx bxs-cart'></i> Seu Carrinho</h2>
+                    <button class="close-cart" id="close-cart"><i class='bx bx-x'></i></button>
+                </div>
+                <div class="cart-items" id="cart-items">
+                    <p class="emply-cart">Carrinho Vazio</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cart-total">R$ 0,00</span>
+                    </div>
+                    <button class="checkout-btn">Finalizar Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="catalogo.js"></script>
+    </main>
+</body>
